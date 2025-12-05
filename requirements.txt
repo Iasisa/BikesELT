@@ -1,0 +1,19 @@
+# ELT Pipeline Dependencies
+# Capital Bikeshare - Apache Airflow + DuckDB
+
+# Core dependencies
+apache-airflow==2.7.3
+duckdb>=0.9.0
+
+# Data processing (optional, solo para export)
+pandas>=2.1.0
+pyarrow>=14.0.0
+numpy>=1.24.0
+
+# Installation instructions:
+# 1. For Docker Airflow (recommended):
+#    Add to .env file:
+#    _PIP_ADDITIONAL_REQUIREMENTS=duckdb>=0.9.0 pandas>=2.1.0 pyarrow>=14.0.0
+#
+# 2. For manual installation:
+#    docker-compose exec airflow-webserver pip install -r ELT/requirements.txt
